@@ -1,5 +1,9 @@
 # INKSPIRE — the maze only exists where your ink has walked
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/hachibei8be-del/makefun-maze-game/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/hachibei8be-del/makefun-maze-game/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
 ![make.fun](https://img.shields.io/badge/make.fun-bounty-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![static](https://img.shields.io/badge/static-no%20build%20step-orange)
 
 A complete original maze game that plays offline in a desktop browser.
